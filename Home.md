@@ -1,1 +1,1 @@
-Welcome to the steefpack-2 wiki!
+Welcome to SteefPack 2 wiki
