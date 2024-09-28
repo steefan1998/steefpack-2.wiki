@@ -17,4 +17,4 @@ Some mods have library mods that are not updated to the version 1.21.1 for examp
 You send it in issues or join my support Discord but use [mclo.gs](https://mclo.gs/)
 
 # I'm a mod developer and i want to remove my mod of this modpack
-I'm sorry to hear that but i hope we can help you to remove the problem or remove your mod from this modpack. You can sent me a message on CurseForge
+I'm sorry to hear that but i hope we can help you to remove the problem or remove your mod from this modpack on the next version of my pack. You can sent me a message on CurseForge
