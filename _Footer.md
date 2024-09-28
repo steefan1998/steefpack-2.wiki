@@ -1,1 +1,1 @@
-For Support just go to this discord server https://discord.com/invite/q5nEBtPRXe
+[Discord SteefPack Support](https://discord.gg/q5nEBtPRXe)
