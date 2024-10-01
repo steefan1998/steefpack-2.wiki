@@ -53,3 +53,9 @@
 -  Client side edits
 -  Simple RPC edited
 -  NeoForge version is 21.1.61
+
+# v6
+-  Removed Stellaris and Enternal Starlight mods
+-  Added Everything is Copper
+-  Updated mods
+-  NeoForge version is 21.1.65
