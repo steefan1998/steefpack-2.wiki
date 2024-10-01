@@ -33,7 +33,7 @@
 -  NeoForge version 21.1.61
 
 # v5
--  MAJOR QUEST UPDATE
+**MAJOR QUEST UPDATE**
 -  Added Just Dire Things Quest line
 -  Added Applied Energistics 2 Quest line
 -  Added Building Tips Quest line
@@ -65,4 +65,4 @@
 
 - FancyMenu changes
 - Updated some mods
-- NeoForge 21.1.65
+- NeoForge version is 21.1.65
