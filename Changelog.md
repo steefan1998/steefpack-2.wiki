@@ -66,3 +66,9 @@
 - FancyMenu changes
 - Updated some mods
 - NeoForge version is 21.1.65
+
+# v7hf
+
+- Discord Rich Pressence update
+- NeoForge 21.1.65
+- Server is the same as v7
