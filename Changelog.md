@@ -59,3 +59,10 @@
 -  Added Everything is Copper
 -  Updated mods
 -  NeoForge version is 21.1.65
+
+# v7
+**Small update**
+
+- FancyMenu changes
+- Updated some mods
+- NeoForge 21.1.65
