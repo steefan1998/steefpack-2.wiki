@@ -1,1 +1,1 @@
-[Discord SteefPack Support](https://discord.gg/q5nEBtPRXe)
+SteefPack made by Steef_an
