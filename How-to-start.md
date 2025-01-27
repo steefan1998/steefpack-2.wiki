@@ -2,6 +2,8 @@
 This mod pack is based of more things to begin with.
 * **Tech-based mods**
 * **Exploration and Magic-based mod**
+
+***
 You make fun of your own imagination.
 
 # What tips where you can begin with.
