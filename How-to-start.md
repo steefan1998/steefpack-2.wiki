@@ -17,4 +17,4 @@ You make fun of your own imagination.
 * The Aether bosses
 
 # Problems or Support needed?
-If something doesn't work properly please make a ticket on this githubpage with the crashlog.
+If something doesn't work properly please make a ticket on this GitHub page with the crash-log.
