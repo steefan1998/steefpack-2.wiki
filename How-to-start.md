@@ -20,3 +20,6 @@ You make fun of your own imagination.
 
 # Problems or Support needed?
 If something doesn't work properly please make a ticket on this GitHub page with the crash-log.
+
+# If you want to see the FAQ
+[The frequent asked questions](https://github.com/steefan1998/steefpack-2/wiki/FAQ)
