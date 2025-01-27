@@ -72,3 +72,23 @@
 - Discord Rich Pressence update
 - NeoForge 21.1.65
 - Server is the same as v7
+
+# v8 - Reworked and renewed
+- Removed Quest's
+- Reworked the whole pack
+- Added YUNGS mods
+- Menu changed
+- NeoForge version 21.1.95
+
+Know bugs
+- Sodium glitches (wil be fixed in the next version)
+
+# v9 - Aether Update
+- Added the Aether
+- Removed some leftovers
+- Fixed Sodium error 
+- NeoForge verison 21.1.113
+Please note that shaders are on. No Server Pack releases in this version.
+
+# v9.1 - Fixed Multiplayer
+- Fixed Multiplayer not working
