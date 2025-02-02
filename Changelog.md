@@ -92,3 +92,15 @@ Please note that shaders are on. No Server Pack releases in this version.
 
 # v9.1 - Fixed Multiplayer
 - Fixed Multiplayer not working
+
+# v9.2 - The Cataclysm Update!
+
+* Replaced Lunar with Enchaned Celetials
+* Added Saturn
+* Deep Aether not updated because of the newest version crashes
+* Added L_Ender Cataclysm
+* Added Bibliocraft Legacy
+* Fixed JAMD not spawning ores in Mining dim
+* Updated most of the mods
+* NeoForge version 21.1.115
+
