@@ -104,3 +104,46 @@ Please note that shaders are on. No Server Pack releases in this version.
 * Updated most of the mods
 * NeoForge version 21.1.115
 
+# v9.2.1 - Minor update
+
+* Updated most of the mods Added some resourcepacks
+* Stardew Valley Furnace GUI
+* Stardew Valley Jade GUI
+* Fresh HUD and Waystones
+* NeoForge version 21.1.120
+
+# v10 - The Created Release
+
+* Updated most of the mods
+* Edited Main Menu with credit to Nielsjuh01
+* Added Forgematica
+* Added AE2 JEI Integration
+* Removed The Aether (for now)
+* Removed Deep Aether (for now)
+* Removed Aether Villages (for now)
+* Removed Amedements (for now)
+* Removed CC Tweaked (discontinued support on CurseForge)
+* NeoForge version is now 21.1.128
+
+**And most of all.**
+
+* Added Create
+
+# v11 - The Space Update
+
+**Updated most of the mods**
+
+* Added Stellaris
+* Added Quality Food
+* Added SpotiCraft
+* Added Create Cheese Factory
+* Added Create Ore Excavation
+
+**Added back whats removed from v10**
+
+* Added The Aether
+* Added Deep Aether
+* Added Aether Villages
+* Added Amedements
+
+* NeoForge version is 21.1.132
