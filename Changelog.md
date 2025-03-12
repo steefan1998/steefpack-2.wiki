@@ -147,3 +147,11 @@ Please note that shaders are on. No Server Pack releases in this version.
 * Added Amedements
 
 * NeoForge version is 21.1.132
+
+# v12 - The Horizons Update
+
+* Added Distant Horizons
+* Removed Spoticraft
+* Removed some delight mods as they were removed from Curseforge
+* Updated mods
+* NeoForge version is 21.1.132
